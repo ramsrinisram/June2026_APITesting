@@ -189,6 +189,7 @@ it will ask you for authentication
 Then Give prompt as
 commit and push code to this repository "https://github.com/ramsrinisram/June2026_APITesting"
 
+grant push for "https://github.com/ramsrinisram/June2026_APITesting"
 and it will ask you to login into GitHub during run time and add the project to GitHub.
 
 to create and push new file
@@ -202,6 +203,12 @@ prompt: create new folder the in the project level "NawFiles" and pull the file 
 
 
 
+Day3- CheckList
+-------------------
+1. How to commit and push in GitHub
+2. prompt AI to "create a status API request"
+3. GoogleAPI
+4. Intro BDD-playwright
 
 
 
